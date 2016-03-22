@@ -1,4 +1,18 @@
-# Set the base image to java8
+# Docker Artifactory
+
+### Artifactory Dockerfile
+
+We can use the following:
+
+- Java base image
+
+- wget Artifactory from bintray
+
+- Mount some volumes, as data and backup
+
+- Exposes port 8081
+
+- Create a sh script
 
 ```Dockerfile
 FROM java
@@ -21,5 +35,5 @@ VOLUME $ARTIFACTORY_HOME/backup
 EXPOSE 8081
 
 # Define default command
-ENTRYPOINT ["/opt/artifactory/bin/artifactory.sh"]
+# ENTRYPOINT ["/opt/artifactory/bin/artifactory.sh"]
 ```

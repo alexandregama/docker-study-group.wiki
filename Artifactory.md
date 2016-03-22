@@ -2,7 +2,7 @@
 
 ### Artifactory Dockerfile
 
-We can use the following:
+We will follow the the steps:
 
 - Java base image
 

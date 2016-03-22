@@ -1,6 +1,6 @@
 # Docker Artifactory
 
-### Artifactory Dockerfile
+### Creating an Artifactory Dockerfile manually
 
 We will follow the the steps:
 
@@ -36,4 +36,18 @@ EXPOSE 8081
 
 # Define default command
 # ENTRYPOINT ["/opt/artifactory/bin/artifactory.sh"]
+```
+
+### Artifactory Dockerfile from Bintray
+
+We can use the Bintray Docker Image also:
+
+```bash
+$ docker pull jfrog-docker-reg2.bintray.io/jfrog/artifactory-pro
+```
+
+To run the Artifactory container:
+
+```bash
+$ docker run --name artifactory -p 8081:8081 jfrog-docker-reg2.bintray.io/jfrog/artifactory-pro
 ```
